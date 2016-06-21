@@ -18,7 +18,7 @@ GoG Lib has been technically designed to:
 
 
 This wiki is the main source of documentation for **developers** working with (or contributing to) the GoG Lib project. Sections include:
-* [[About GoG Lib|goglib-overview]] (this section) - introducing GoG Lib, why we built it and what it does
+* [[About GoG Lib|GoG-Lib-overview]] (this section) - introducing GoG Lib, why we built it and what it does
 * [[Project and Community|goglib-project-and-community]] - the open-source project, our community and how to contribute
 * [[Setup Guide|Setting-up-snowplow]] - a step-by-step guide to setting up and running GoG Lib
 * [[Technical Documentation|goglib-technical-documentation]] - technical documentation on GoG Lib and its layers

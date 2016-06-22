@@ -1,4 +1,4 @@
-The GoG Lib team works with the open source community to deliver GoG Lib, the world's most powerful analytics platform. We are proud to be involved in developing, releasing and nurturing open source projects, helping to build and sustain communities (of analysts as well as coders) around them.
+The GoG Lib team works with the open source community to deliver GoG Lib, the newest grammar of graphics implementation using JavaScript. We are proud to be involved in developing, releasing and nurturing open source projects.
 
 
 ## Contributing
@@ -9,7 +9,7 @@ To get involved, share your ideas, and collaborate with us, head to our [[Contri
 ## Improve Snowplow
 
 * [Ticket system] [issues] - report bugs and make feature requests
-* [Snowplow wiki] [wiki] - fork it to contribute tips and documentation
+* [GoG Lib wiki] [wiki] - fork it to contribute tips and documentation
 
-[issues]: https://github.com/snowplow/snowplow/issues
-[wiki]: https://github.com/snowplow/snowplow/wiki
+[issues]: https://github.com/hci-lab/gog-lib/issues
+[wiki]: https://github.com/hci-lab/gog-lib/wiki

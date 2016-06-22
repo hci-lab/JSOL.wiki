@@ -1,4 +1,4 @@
-The GoG Lib team works with the open source community to deliver GoG Lib, the newest grammar of graphics implementation using JavaScript . We are proud to be involved in developing, releasing and nurturing open source projects.
+The GoG Lib team works with the open source community to deliver GoG Lib, the newest grammar of graphics implementation using JavaScript. We are proud to be involved in developing, releasing and nurturing open source projects.
 
 
 ## Contributing

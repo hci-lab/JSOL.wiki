@@ -19,7 +19,7 @@ Data sets can be specified directly (either through including the data inline or
 **Examples**
 
 1. Loading static data:
-```html
+```json
   {
         "name": "table",
         "values": [
@@ -36,7 +36,7 @@ Data sets can be specified directly (either through including the data inline or
 where `name` is the dataset name which should be unique.
 
 2. Loading data from a file:
-```html
+```json
   {
         "name": "table2",
         "values" : "filename.csv",

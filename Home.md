@@ -7,7 +7,7 @@ This wiki is the main source of documentation for **developers** working with (o
 | About GoG Lib             | Project & Community              | Setup Guide          | Technical Documentation                  |
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
 | [[/images/help.png]] | [[/images/users.png]] | [[/images/tools.png]] | [[/images/database.png]] |
-| [[About GoG Lib|GoG-Lib-overview]] | [[Project & Community|GoG-Lib-project-and-community]]       | [[Setup Guide|Setting-up-goglib]] | [[Technical Documentation|goglib-technical-documentation]]|
+| [[About GoG Lib|GoG-Lib-overview]] | [[Project & Community|GoG-Lib-project-and-community]]       | [[Setup Guide|Setting-up-GoG-Lib]] | [[Technical Documentation|goglib-technical-documentation]]|
 | Introducing GoG Lib - why we built it and what it does | About the open-source project and how to contribute | A step-by-step guide to running GoG Lib | Detailed technical documentation on GoG Lib and its layers |
 
 ## Questions or need help?

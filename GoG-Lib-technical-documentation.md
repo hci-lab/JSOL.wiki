@@ -30,7 +30,7 @@ Data sets can be specified directly (either through including the data inline or
           {"x": 5,"y": 81},
           {"x": 6,"y": 53},
           {"x": 7,"y": 19}
-   }
+  }
 ```
 
 where `name` is the dataset name which should be unique.

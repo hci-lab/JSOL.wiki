@@ -107,3 +107,7 @@ we use [[d3|https://github.com/d3/d3]] for scaling data.
 |  domain| an object includes 2 keys `"data"` key which is a string defines dataset name, `"field"` a string value represents the value to be scaled 
 
 For more information about scales and how d3 scales works please refer to [[d3-scale|https://github.com/d3/d3-scale]]
+
+##5. geom
+
+Coming soon.

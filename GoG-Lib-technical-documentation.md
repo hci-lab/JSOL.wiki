@@ -55,6 +55,43 @@ you can load `.csv`, `.json` and `.tsv` files.
 
 ##3. transform
 
+Apply statistics and transformation on columns of data has never been easier, define your own statistical method or use pre defined method using JavaScript or R thanks to `opencpu`
 
+**Example**
+
+1. Working with JavaScript statistical methods:
+
+```json
+            {
+                "function": "power",
+                "properties": {
+                    "data": "dataName",
+                    "field": "x",
+                    "power" : "3",
+                    "name" : "dataName_power"
+                }
+            }
+```
+
+Where `function` represents statistical function name to be called. `properties` object includes `data` which is the data name to apply method on, `field` data column as input to statistical function and `name` is the new column created as an output.
+To know more about built in methods and how to define new ones please refer to [[Up and Running with transformers|GoG-Lib-transformers]]
+
+2. Working with R statistical methods:
+
+```json
+            {
+                "lang": "R",
+                "function": "lowess",
+                "properties": {
+                    "data": "iris",
+                    "library" : "stats",
+                    "field": "x",
+                    "name": "lowess_x"
+                }
+            }
+```
+
+where `lang` specifies the statistical function platform, `function` represents function name to be called. `properties` object includes `data` which is the data name to apply method on, `field` data column as input to statistical function and `name` is the new column created as an output.
+please refer to [[Up and Running with transformers|GoG-Lib-transformers]] for more details.
 
 

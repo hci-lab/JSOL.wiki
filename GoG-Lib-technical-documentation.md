@@ -4,7 +4,7 @@ The technical documentation reflects the GoG Lib architecture, each Json should 
 
 ##1. Mandartory configurations
 
-| key   |   required | discribtion |
+| key   |   required | description |
 |---| --- | ---|
 | id  | yes | Canvas id where the graphic appears |
 | width  | yes | numeric value represents canvas width |
@@ -95,3 +95,15 @@ where `lang` specifies the statistical function platform, `function` represents 
 please refer to [[Up and Running with transformers|GoG-Lib-transformers]] for more details.
 
 
+##4. scale
+
+we use [[d3|https://github.com/d3/d3]] for scaling data.
+
+| Key  | description |
+|---|---|
+|  name | a string value represents scale name
+|  type | a string value represents scale type. example `"linear"`, `"log"`, `"category10"`.. 
+|  range| a string value equals `"width"` or `"height"`. can use an array as a range, example `[2,5]` where 2 is minmum value and 5 is the maximum value
+|  domain| an object includes 2 keys `"data"` key which is a string defines dataset name, `"field"` a string value represents the value to be scaled 
+
+For more information about scales and how d3 scales works please refer to [[d3-scale|https://github.com/d3/d3-scale]]

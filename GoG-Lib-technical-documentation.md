@@ -102,7 +102,7 @@ we use [[d3|https://github.com/d3/d3]] for scaling data.
 | Key  | description |
 |---|---|
 |  name | a string value represents scale name
-|  type | a string value represents scale type. example `"linear"`, `"log"`, `"category10"`.. 
+|  type | a string value represents scale type. example `"linear"`, `"log"`, `"category10"`. 
 |  range| a string value equals `"width"` or `"height"`. can use an array as a range, example `[2,5]` where 2 is minmum value and 5 is the maximum value
 |  domain| an object includes 2 keys `"data"` key which is a string defines dataset name, `"field"` a string value represents the value to be scaled 
 

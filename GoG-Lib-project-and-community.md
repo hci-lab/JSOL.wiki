@@ -14,4 +14,4 @@ To get involved, share your ideas, and collaborate with us, head to our [[Contri
 * [GoG Lib wiki] [wiki] - fork it to contribute tips and documentation
 
 [issues]: https://github.com/hci-lab/gog-lib/issues
-[wiki]: https://github.com/hci-lab/gog-lib/wiki
+[wiki]: https://github.com/AESN/gog-lib/wiki

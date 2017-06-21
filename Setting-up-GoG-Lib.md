@@ -2,7 +2,7 @@
 
 Setting up **GoG Lib** is quite easy and straight forward:
 
-1. Clone **GoG Lib** repo `git clone https://github.com/hci-lab/gog-lib.git`.
+1. Clone **GoG Lib** repo `git clone https://github.com/AESN/gog-lib`.
 2. Include following scripts in the same order
 ```html
 <script src="dist/datalib.min.js"></script>
@@ -12,7 +12,18 @@ Setting up **GoG Lib** is quite easy and straight forward:
 <script src="dist/Canvas-Parser.js"></script>
 <script src="gog-lib.js"></script>
 ```
-
+initialize your canvas in body section  such this
+`<canvas id="canvas1" width="1200" height="500"></canvas>`
+define your own specification object as you want 
+```
+<script>
+    var specification = {
+        //define your own work here
+ };
+</script>
+```
+call  GoG_Parser(specification) to send specification object .
+` GoG_Parser(specification); `
 That's it, you are ready to generate your awesome charts!
 
 Note:

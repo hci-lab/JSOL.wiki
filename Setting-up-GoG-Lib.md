@@ -13,6 +13,7 @@ Setting up **GoG Lib** is quite easy and straight forward:
 <script src="gog-lib.js"></script>
 ```
 initialize your canvas in body section  such this
+
 `<canvas id="canvas1" width="1200" height="500"></canvas>`
 define your own specification object as you want 
 ```
@@ -24,6 +25,7 @@ define your own specification object as you want
 ```
 call  GoG_Parser(specification) to send specification object .
 ` GoG_Parser(specification); `
+
 That's it, you are ready to generate your awesome charts!
 
 Note:

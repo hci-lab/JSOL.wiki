@@ -2,7 +2,7 @@
 
 Open-source, portable Grammar of Graphics implementation using JavaScript and Canvas.
 
-GoG Lib is an **on going**, JavaScript based library with minimal dependencies:
+GoG Lib is a JavaScript based library with minimal dependencies:
 
 * Apply statistical methods to gain better insights.
 * Use more than one geometry to convey information 
